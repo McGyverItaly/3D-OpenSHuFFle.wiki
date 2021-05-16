@@ -1,3 +1,6 @@
 # Welcome to the 3D-OpenSHuFFle wiki! 
 # Benvenuti al wiki di 3D-OpenSHuFFle!
-
+Questa utility, relativamente spartana, vuole dare impulso ad un modo di disegnare e progettare, già ampiamente affermatosi con OpenSCAD e con gli addons che gli sono stati dedicati nel tempo, ma che tuttavia meritava una ulteriore evoluzione, a nostro parere.  
+L'idea di realizzare una utility tramite un ambiente di programmazione in stile "minimal", con tempi di installazione di pochi secondi e spazi su disco ridotti all'osso, discende dalla strabordanza, su Github, di applicativi che richiedono ciascuno un preciso ambiente di installazione e, spesso, ore di lavoro per l'utente non smaliziato. Qui, al contrario, si vuole dotare il disegnatore di uno strumento che, se al momento è dedicato ad OpenScad ed è realizzato su base OpenEuphoria, in futuro potrebbe generare poliedri complessi per qualunque applicativo grafico e girare in ambienti quali Python, Jawa ed altri ancora, persino in modalità web-based.
+Quindi l'oggetto dello sviluppo non è tanto il programmino attualmente condiviso su questa piattaforma, bensì il linguaggio definito "3D-OpenShuffle", con files di estensione ".shuf". 
+L'idea di base è quella di sviluppare un potente linguaggio che traduca in poliedri delle idee, dei concetti grafici, in maniera simile a quanto avviene già in altri ambiti, ma in un contesto "Open Source" (quindi sganciato dai grandi brand) ed il più possibile trasversale. La fase finale del progetto prevede di estendere anche ai grandi brand questa possibilità.
